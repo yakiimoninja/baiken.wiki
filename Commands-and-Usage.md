@@ -1,6 +1,6 @@
 # Commands
 
-### Commands can be invoked by using `/` commands or directly mentioning Baiken.
+**Commands can be invoked by using `/` commands or directly mentioning Baiken.**
 
 - **Command**: `/frames`. \
 Displays the frame data of a move along with an image.\
@@ -38,7 +38,7 @@ Displays a help message.
 
 # Usage notes.
 
- - ### **`/`** commands can be substituted with direct mentions if preferred.
+ - **`/` commands can be substituted with direct mentions if preferred.**
    - Doing so will enable the use of shorthand commands.
       - Example: `@Baiken f sol 2k` same as `/frames sol 2k`.
       - Example: `@Baiken h ky 6p` same as `/hitboxes ky 6p`.
