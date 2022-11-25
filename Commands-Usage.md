@@ -1,3 +1,4 @@
+# Usage
  - **`/` commands can be substituted with direct mentions if preferred.**
    - Doing so will enable the use of shorthand commands.
       - Example: `@Baiken f sol 2k` same as `/frames sol 2k`.
@@ -24,3 +25,27 @@
 
 - **For a fully charged dust attack the alias `5D!` can be used instead.**
   - Example: `/frames chipp 5D!`.
+
+# Character specifics
+- **For normals that have levels like Nagoriyuki.**
+  - Add the level number next to the normal.
+  - For Level 1 `fS`: `/frames nago fs`. 
+  - For Level 2 `fS`: `/frames nago fs2`.
+  - For Level 3 `fS`: `/frames nago fs3`.
+  - If it's a level 1 normal nothing needs to be added since it's the default state.
+
+- **For specials that have levels like Goldlewis.**
+  - Add the level number next to the special.
+  - For Level 1 `Thunderbird`: `/frames gold Drone`.
+  - For Level 2 `Thunderbird`: `/frames gold Drone 2`.
+  - For Level 3 `Thunderbird`: `/frames gold Drone 3`.
+  - The above is not always the case depending on the special move and alias used.
+  - For Level 1 `Thunderbird`: `/frames gold D1`.
+  - For Level 2 `Thunderbird`: `/frames gold D2`.
+  - For Level 3 `Thunderbird`: `/frames gold D3`.
+  - See `/aliases gold` for more info on his aliases.
+
+- **For Testament's different Grave Reaper versions use as shown.**
+  - Regular version: `/frames testament 236S`.
+  - Partially charged version: `/frames testament 236S!`.
+  - Fully charged version: `/frames testament 236S!!`.
