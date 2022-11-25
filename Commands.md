@@ -1,5 +1,3 @@
-# Commands
-
 **Commands can be invoked by using `/` commands or directly mentioning Baiken.**
 
 - **Command**: `/frames`. \
